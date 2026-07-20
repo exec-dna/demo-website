@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Everbloom Landscaping & Design</title>
+    <meta
+      name="description"
+      content="Everbloom Landscaping & Design — garden design, lawn care, and outdoor living for homes across the valley."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- This is a demo client website used to exercise Meridian's public
+         integration points: the contact form (lead ingestion) and the
+         live-chat widget. It is intentionally a plain static site — exactly
+         what a "custom HTML" Meridian source looks like. -->
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">🌿</span>
+          <span class="brand-name">Everbloom</span>
+        </a>
+        <nav class="nav">
+          <a href="#services">Services</a>
+          <a href="#why">Why us</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-sm" href="#contact">Get a quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Garden design · Lawn care · Outdoor living</p>
+            <h1>Landscapes that feel like they were always there.</h1>
+            <p class="lede">
+              Everbloom designs, plants, and maintains beautiful, low-effort gardens for homes
+              across the valley. Tell us about your space and we&apos;ll send a free, no-pressure
+              quote.
+            </p>
+            <div class="hero-cta">
+              <a class="btn" href="#contact">Get your free quote</a>
+              <a class="btn btn-ghost" href="#services">See what we do</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="blob"></div>
+            <div class="hero-emoji">🌳</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section">
+        <div class="wrap">
+          <h2 class="section-title">What we do</h2>
+          <div class="cards">
+            <article class="card">
+              <div class="card-icon">🌷</div>
+              <h3>Garden design</h3>
+              <p>
+                Bespoke planting plans that suit your soil, light, and lifestyle — from cottage
+                borders to modern low-water gardens.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-icon">🌱</div>
+              <h3>Lawn &amp; maintenance</h3>
+              <p>
+                Seasonal care that keeps things green: mowing, feeding, aeration, and tidy edges
+                without you lifting a finger.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-icon">🪵</div>
+              <h3>Outdoor living</h3>
+              <p>
+                Patios, decks, raised beds, and lighting that turn the garden into another room
+                of the house.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why us -->
+      <section id="why" class="section section-alt">
+        <div class="wrap why-grid">
+          <div>
+            <h2 class="section-title">Why homeowners choose Everbloom</h2>
+            <ul class="ticks">
+              <li>Fixed-price quotes with no surprises</li>
+              <li>Local, insured, and fully guaranteed work</li>
+              <li>Sustainable, water-wise planting</li>
+              <li>One point of contact from design to done</li>
+            </ul>
+          </div>
+          <div class="stat-row">
+            <div class="stat"><span class="stat-num">450+</span><span>gardens planted</span></div>
+            <div class="stat"><span class="stat-num">12</span><span>years local</span></div>
+            <div class="stat"><span class="stat-num">4.9★</span><span>average review</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / lead form -->
+      <section id="contact" class="section">
+        <div class="wrap contact-grid">
+          <div class="contact-copy">
+            <h2 class="section-title">Get your free quote</h2>
+            <p>
+              Tell us a little about your garden and we&apos;ll be in touch within one business
+              day. Prefer to chat? Use the bubble in the corner.
+            </p>
+            <p class="contact-meta">
+              🌿 Everbloom Landscaping &amp; Design<br />
+              Mon–Sat · 8am–6pm
+            </p>
+          </div>
+
+          <form id="lead-form" class="lead-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone <span class="opt">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="service">What do you need?</label>
+              <select id="service" name="service">
+                <option>Garden design</option>
+                <option>Lawn &amp; maintenance</option>
+                <option>Outdoor living / build</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Tell us about your space</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button id="submit-btn" class="btn btn-block" type="submit">Send my request</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>🌿 Everbloom Landscaping &amp; Design</span>
+        <span class="muted">Demo site · powered by a Meridian CRM workspace</span>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
