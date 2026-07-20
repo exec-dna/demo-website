@@ -10,16 +10,14 @@
  *    In Meridian: Workspace → Settings → Chat widgets → copy the snippet,
  *    then paste just the src="..." URL here.
  *
- * The values below are pre-filled to work against a LOCAL Meridian dev
- * server (http://localhost:3000) using the demo Acme Landscaping keys, so
- * the site works the moment you run `npm run dev` in the Meridian repo.
- * For production, swap http://localhost:3000 for your Netlify URL
- * (e.g. https://projectmrd.netlify.app).
+ * The values below point at the DEPLOYED Meridian (projectmrd.netlify.app)
+ * using the demo Acme Landscaping keys. For local testing against a dev
+ * server, swap the host for http://localhost:3000.
  */
 window.MERIDIAN_CONFIG = {
   ingestEndpoint:
-    "http://localhost:3000/api/ingest/demo0acme0webflow0key0abcdef1234",
+    "https://projectmrd.netlify.app/api/ingest/demo0acme0webflow0key0abcdef1234",
 
   widgetScriptUrl:
-    "http://localhost:3000/api/widget/demo0acme0chat0widget0key0123456",
+    "https://projectmrd.netlify.app/api/widget/demo0acme0chat0widget0key0123456",
 };
