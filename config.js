@@ -20,4 +20,9 @@ window.MERIDIAN_CONFIG = {
 
   widgetScriptUrl:
     "https://projectmrd.netlify.app/api/widget/demo0acme0chat0widget0key0123456",
+
+  // 3) blogApi — published blog posts for this workspace (blog.html).
+  //    Shape: {meridian}/api/public/blog/{agencySlug}/{workspaceSlug}
+  blogApi:
+    "https://projectmrd.netlify.app/api/public/blog/apex-digital/acme-landscaping",
 };

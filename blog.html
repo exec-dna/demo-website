@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog — Everbloom Landscaping &amp; Design</title>
+    <meta
+      name="description"
+      content="Seasonal advice, planting guides and project stories from the Everbloom team."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="blog.css" />
+  </head>
+  <body>
+    <!-- Blog posts are authored in the Meridian CRM and served through its
+         public read API. Nothing here is hard-coded — see script-blog.js. -->
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">🌿</span>
+          <span class="brand-name">Everbloom</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html#services">Services</a>
+          <a href="index.html#why">Why us</a>
+          <a href="blog.html">Blog</a>
+          <a class="btn btn-sm" href="index.html#contact">Get a quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="blog-hero">
+        <div class="wrap">
+          <p class="eyebrow">From the garden</p>
+          <h1 id="page-title">The Everbloom journal</h1>
+          <p class="lede" id="page-lede">
+            Seasonal advice, planting guides and stories from projects around the valley.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <!-- Post list -->
+          <div id="post-list" class="post-list" hidden></div>
+
+          <!-- Single post -->
+          <article id="post-view" class="post-view" hidden>
+            <a class="back-link" href="blog.html">← All posts</a>
+            <h1 id="post-title"></h1>
+            <p class="post-meta" id="post-meta"></p>
+            <div id="post-body" class="post-body"></div>
+          </article>
+
+          <!-- States -->
+          <p id="state-loading" class="state">Loading posts…</p>
+          <p id="state-empty" class="state" hidden>
+            No posts published yet. Write one in the Meridian CRM and hit Publish — it will
+            appear here.
+          </p>
+          <p id="state-error" class="state state-error" hidden></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>🌿 Everbloom Landscaping &amp; Design</span>
+        <span class="muted">Demo site · blog powered by a Meridian CRM workspace</span>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script-blog.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
